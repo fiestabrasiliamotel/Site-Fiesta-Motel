@@ -2,6 +2,7 @@
   "name": "site-fiesta-motel",
   "redirects": [
     { "source": "/cardapiofiesta", "destination": "/cardapio.html", "permanent": true },
+    { "source": "/cardapiofiesta/", "destination": "/cardapio.html", "permanent": true },
     { "source": "/cardapiofiesta/:path*", "destination": "/cardapio.html", "permanent": true }
   ]
 }
